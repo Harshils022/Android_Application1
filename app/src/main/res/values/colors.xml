@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#8FCE00</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+
+
+    <color name="my_primary">#000000</color>
+    <color name="my_secondary">#7FF854</color>
+    <color name="overlay_black">#AA000000</color>
+    <color name="hint">#CCCCCC</color>
+    <color name="primary">#16E66D</color>
+    <color name="secondary">#00D6FF</color>
+
+
+
+    <color name="green">#61AF2B</color>
+    <color name="grey">#696969</color>
+    <color name="light_grey">#F0F3F6</color>
+    <color name="olive_green">#D6F0D2</color>
+    <color name="light_blue">#E6EAFA</color>
+    <color name="orange">#FCF1E3</color>
+    <color name="purple">#F8E8F8</color>
+    <color name="red">#E6B44C</color>
+    <color name="blue">#5476E2</color>
+    <color name="violet">#A559D9</color>
+
+    <color name="grey_500">#9E9E9E</color>
+    <color name="colorPrimary">#03DAC5</color>
+
+    <color name="colorBackground">#FFFFFFFF</color>
+
+
+    <color name="your_fab_color">#FF4081</color>
+    <color name="dark_grey">#A9A9A9</color>
+    <color name="search_hint_color">#CCCCCC</color>
+
+</resources>

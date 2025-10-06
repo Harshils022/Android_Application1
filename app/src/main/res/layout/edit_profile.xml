@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="#537D5D"
+    tools:context=".ui.Edit.Edit_profile">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.30"/>
+
+
+
+
+    <ImageButton
+        android:id="@+id/back_profile"
+        android:layout_width="31dp"
+        android:layout_height="45dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:rotation="180"
+        android:src="@drawable/arrow"
+        android:layout_marginTop="30dp"
+        app:layout_constraintStart_toStartOf="@id/guideline_20"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/profile_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/engagement"
+        android:text="@string/your_profile"
+        android:textColor="#662D2D"
+        android:textSize="40sp"
+        app:layout_constraintBottom_toTopOf="@+id/imageView5"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView5"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_marginBottom="-50dp"
+        android:background="@drawable/circle_back"
+        android:elevation="1dp"
+        android:backgroundTint="#537D5D"
+        android:src="@drawable/profile_image"
+        app:layout_constraintBottom_toTopOf="@+id/guideline"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout_1"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginBottom="-30dp"
+        android:background="@drawable/rect_back_3"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="@id/guideline"
+        app:layout_constraintVertical_bias="0.0"
+        tools:layout_editor_absoluteX="0dp">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideline_20"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.05" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideline_22"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.95" />
+
+        <TextView
+            android:id="@+id/name_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp"
+            android:text="@string/name"
+            android:textColor="#537D5D"
+            app:layout_constraintStart_toStartOf="@id/guideline_20"
+            app:layout_constraintTop_toTopOf="@id/constraintLayout_1" />
+
+        <!-- Name Input -->
+        <EditText
+            android:id="@+id/name_input"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:hint="@string/enter_your_name"
+            android:text="@string/raj_shah"
+            app:layout_constraintEnd_toEndOf="@id/guideline_22"
+            app:layout_constraintStart_toStartOf="@id/guideline_20"
+            app:layout_constraintTop_toBottomOf="@+id/name_label" />
+
+        <!-- Email Label -->
+        <TextView
+            android:id="@+id/email_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="#537D5D"
+            android:text="@string/email"
+            app:layout_constraintStart_toStartOf="@id/guideline_20"
+            app:layout_constraintTop_toBottomOf="@id/name_input" />
+
+        <!-- Email Input -->
+        <EditText
+            android:id="@+id/email_input"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:hint="Enter your email"
+            android:textColor="@color/black"
+            android:text="@string/abc_gmail_com"
+            app:layout_constraintEnd_toEndOf="@id/guideline_22"
+            app:layout_constraintStart_toStartOf="@id/guideline_20"
+            app:layout_constraintTop_toBottomOf="@id/email_label" />
+
+        <!-- Save Button -->
+        <Button
+            android:id="@+id/save_profile_button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#662D2D"
+            android:text="Save changes"
+            android:textColor="@color/white"
+            app:circularflow_angles="10dp"
+            app:layout_constraintEnd_toEndOf="@id/guideline_22"
+            app:layout_constraintStart_toStartOf="@id/guideline_20"
+            app:layout_constraintTop_toBottomOf="@id/email_input" />
+
+        <!-- Logout Button -->
+        <Button
+            android:id="@+id/logout_button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#662D2D"
+            android:text="Logout"
+            android:textColor="@color/white"
+            app:layout_constraintEnd_toEndOf="@id/guideline_22"
+            app:layout_constraintStart_toStartOf="@id/guideline_20"
+            app:layout_constraintTop_toBottomOf="@id/save_profile_button" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

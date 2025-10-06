@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_leaves"
+    tools:context=".ui.activity_signup.activity_signup">
+
+
+
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.40" />
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/plantcare_logo"
+        android:src="@drawable/logo"
+        app:layout_constraintBottom_toTopOf="@+id/guideline_9"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:cardBackgroundColor="#89FF5E"
+        app:cardCornerRadius="35dp"
+        android:layout_marginBottom="-30dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/guideline_9">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guideline_11"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.07" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guideline_12"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.94" />
+
+            <TextView
+                android:id="@+id/sign_in_here"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:text="@string/sign_up"
+                android:textColor="@color/black"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+
+            <EditText
+                android:id="@+id/email"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:autofillHints=""
+                android:background="@drawable/edittext_bg"
+                android:hint="@string/enter_email"
+                android:inputType="textEmailAddress"
+                android:paddingVertical="17dp"
+                android:paddingHorizontal="17dp"
+                android:layout_marginTop="10dp"
+                android:textColor="@color/black"
+                android:textColorHint="@color/black"
+                android:textSize="15sp"
+                app:layout_constraintEnd_toEndOf="@id/guideline_12"
+                app:layout_constraintStart_toStartOf="@id/guideline_11"
+                app:layout_constraintTop_toBottomOf="@+id/sign_in_here"/>
+
+            <EditText
+                android:id="@+id/password"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:autofillHints=""
+                android:background="@drawable/edittext_bg"
+                android:hint="@string/enter_password"
+                android:inputType="textPassword"
+                android:paddingVertical="17dp"
+                android:paddingHorizontal="17dp"
+                android:layout_marginTop="10dp"
+                android:textColor="@color/black"
+                android:textColorHint="@color/black"
+                android:textSize="15sp"
+                app:layout_constraintEnd_toEndOf="@id/guideline_12"
+                app:layout_constraintStart_toStartOf="@id/guideline_11"
+                app:layout_constraintTop_toBottomOf="@+id/email" />
+
+
+            <Button
+                android:id="@+id/Signup_Button"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/rounded_button"
+                android:backgroundTint="@color/black"
+                android:layout_marginTop="15dp"
+                android:text="@string/sign_up"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="@id/guideline_12"
+                app:layout_constraintStart_toStartOf="@id/guideline_11"
+                app:layout_constraintTop_toBottomOf="@+id/password"  />
+
+            <TextView
+                android:id="@+id/OR"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:alpha="0.9"
+                android:gravity="center"
+                android:text="@string/or"
+                android:textSize="15sp"
+                android:layout_marginTop="15dp"
+                android:textStyle="bold"
+                app:layout_constraintTop_toBottomOf="@+id/Signup_Button" />
+
+            <LinearLayout
+                android:id="@+id/googleButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/rounded_button"
+                android:backgroundTint="@color/white"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="12dp"
+               android:layout_marginTop="15dp"
+                app:layout_constraintEnd_toEndOf="@id/guideline_12"
+                app:layout_constraintStart_toStartOf="@id/guideline_11"
+                app:layout_constraintTop_toBottomOf="@+id/OR" >
+
+                <ImageView
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:contentDescription="@string/google"
+                    android:src="@drawable/google_icon" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:text="@string/continue_with_google"
+                    android:textColor="#070000"
+                    android:textSize="15sp"
+                    android:textStyle="" />
+            </LinearLayout>
+
+
+
+            <TextView
+                android:id="@+id/Already"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/already_have_an_account"
+                android:textSize="16sp"
+                android:layout_marginTop="15dp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="@id/guideline_12"
+                app:layout_constraintStart_toStartOf="@id/guideline_11"
+                app:layout_constraintTop_toBottomOf="@+id/googleButton"/>
+
+
+            <TextView
+                android:id="@+id/login"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:text="@string/sign_in_here"
+                android:textColor="@color/my_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="@id/guideline_12"
+                app:layout_constraintStart_toStartOf="@id/guideline_11"
+                app:layout_constraintTop_toBottomOf="@+id/Already"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:alpha="0.6"
+                android:gravity="center"
+                android:text="Made by CodeFreaks"
+                android:textColor="#004D40"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="@id/guideline_12"
+                app:layout_constraintStart_toStartOf="@id/guideline_11"
+                app:layout_constraintTop_toBottomOf="@+id/login"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    </androidx.cardview.widget.CardView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

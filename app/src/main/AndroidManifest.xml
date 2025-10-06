@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32"/>
+
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/aaaaa"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/aaaaa"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Plant_Care"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true" android:windowSoftInputMode="adjustPan"> </activity>
+
+        <activity
+            android:name=".ui.activity_signup.activity_signup"
+            android:exported="false"
+            android:windowSoftInputMode="adjustPan"/>
+
+        <activity
+            android:name=".launcher"
+            android:exported="true"
+            android:theme="@style/Theme.Plant_Care">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.des.description_main"
+            android:exported="false"/>
+        <activity android:name=".ui.Edit.Edit_profile"
+            android:exported="false"/>
+        <activity android:name=".ui.activity_signup.activity_signin"
+            android:exported="false"/>
+
+        <activity android:name=".InOut"
+            android:exported="false"/>
+
+
+        <activity android:name=".diagnose"
+            android:exported="false"/>
+
+        <activity android:name=".ui.des.des_my"
+            android:exported="false"/>
+
+        <activity android:name=".ui.des.TimerActivity"
+            android:exported="false" />
+
+        <activity android:name=".Bell_icon"
+            android:exported="false"/>
+
+        <receiver
+            android:name=".ui.des.AlarmReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+
+</manifest>
